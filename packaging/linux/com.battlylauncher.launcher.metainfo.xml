@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.battlylauncher.launcher</id>
+  <name>Battly Launcher</name>
+  <summary>Manage and launch Minecraft Java Edition instances</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://github.com/BattlyLauncher/battlylauncher/blob/main/LICENSE.MD</project_license>
+  <developer id="com.battlylauncher">
+    <name>TECNO BROS Studios</name>
+  </developer>
+  <launchable type="desktop-id">com.battlylauncher.launcher.desktop</launchable>
+  <description>
+    <p>Battly Launcher lets you install and start Minecraft Java Edition and keep different game setups in separate instances. Each instance can use its own Minecraft version, mod loader, Java settings and memory limits.</p>
+    <p>Find mods and modpacks from Modrinth and CurseForge, or import a modpack from a file. You can also manage your skins, keep a list of servers and share worlds with friends through Battly Worlds.</p>
+    <p>The free edition includes advertising. An optional Battly+ subscription adds features such as custom capes.</p>
+  </description>
+  <url type="homepage">https://battlylauncher.com</url>
+  <url type="vcs-browser">https://github.com/BattlyLauncher/battlylauncher</url>
+  <screenshots>
+    <screenshot type="default">
+      <image width="1600" height="900">https://battlylauncher.com/assets/img/design/battly-3.1/en/home.webp</image>
+      <caption>The Battly Launcher home screen</caption>
+    </screenshot>
+    <screenshot>
+      <image width="1600" height="900">https://battlylauncher.com/assets/img/design/battly-3.1/en/instances.webp</image>
+      <caption>Minecraft instances with separate versions and mod loaders</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1">
+    <content_attribute id="money-advertising">moderate</content_attribute>
+    <content_attribute id="money-purchasing">intense</content_attribute>
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-audio">mild</content_attribute>
+    <content_attribute id="social-contacts">mild</content_attribute>
+    <content_attribute id="social-info">intense</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="3.1.2" date="2026-12-06">
+      <url type="details">https://github.com/BattlyLauncher/battlylauncher/releases/tag/v3.1.2</url>
+    </release>
+  </releases>
+</component>

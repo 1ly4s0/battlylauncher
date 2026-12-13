@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Battly Launcher
+Comment=Manage and launch Minecraft Java Edition instances
+Exec=battlylauncher
+Icon=com.battlylauncher.launcher
+Terminal=false
+Categories=Game;
+Keywords=Minecraft;Java;Mods;Modpacks;Instances;
